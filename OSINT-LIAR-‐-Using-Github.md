@@ -1,0 +1,8 @@
+### Introduction
+Using GitHub to store the data you collect during an OSINT (Open Source Intelligence) investigation offers numerous benefits. Firstly, GitHub provides a robust version control system that allows you to track changes to your data over time. This versioning capability is essential for OSINT investigations, because it can demonstrate that your data has not been changed.
+
+Moreover, GitHub's collaborative features enable multiple investigators to work on the same project simultaneously, facilitating seamless sharing of insights and findings. The platform's issue tracking and project management tools also help in organizing and prioritizing tasks, making the investigation process more structured and efficient.
+
+Additionally, GitHub's cloud-based infrastructure ensures that your data is securely stored and accessible from anywhere, reducing the risk of data loss due to hardware failures or other local issues. The platform's integration with various tools and services can further enhance your OSINT workflows, allowing for automated data processing and analysis. Importantly, OSINT LIAR makes it remarkably easy to backup your data on GitHub. With just a few clicks, OSINT LIAR integrates with your GitHub account, automating the backup process and ensuring that all your critical data is securely stored and easily retrievable. This integration not only saves time but also provides peace of mind, knowing that your investigative data is backed up in a reliable and accessible manner.
+
+### OSINT LIAR - Github Walkthrough
