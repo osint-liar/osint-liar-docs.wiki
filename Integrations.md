@@ -1,5 +1,9 @@
 # Integrations
+Integrations with external applications is a must have in order to get the most out of your data collections. They enable you to push or pull to services that provide:
+* Data Backups
+* * Github
+* Visualizations
+* Reporting
+* Dashboards
+* Data Collectors
 
-Integrations can be broken up into two categories:
-1. Chrome Extension integrations
-2. Server Extensions
