@@ -8,4 +8,4 @@ Integrations with external applications is a must have in order to get the most 
 * Data Collectors
   * [Curl ClI Upload](osint-liar-curl-cli-upload-data-collection)
   * [SingleFile](osint-liar-singlefile-integration-data-collection)
-  * [GoFullPage - Full Page Screen Capture](osint-liar-go-full-page-data-collection
+  * [GoFullPage - Full Page Screen Capture](osint-liar-go-full-page-data-collection)
