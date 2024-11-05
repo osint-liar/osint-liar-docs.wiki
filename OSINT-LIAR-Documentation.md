@@ -1,4 +1,4 @@
-# Linux Installation
+# OSINT LIAR Linux Installation
 Download the latest Debian package from the Google Drive https://drive.google.com/drive/folders/1U4EdhaZFFBcUdFiOmCwQUQsR3gOG3GwB
 
 To install the package run 
