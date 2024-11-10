@@ -11,6 +11,8 @@ An invalid URL endpoint can result from several issues:
 - Configuration errors: Misconfiguration in the environment settings where base URLs are wrongly set.
 
 # How To Fix It
+Make sure the software is installed. You can download the latest version from our Google Drive https://drive.google.com/drive/folders/1U4EdhaZFFBcUdFiOmCwQUQsR3gOG3GwB?usp=sharing
+
 If you are using a locally installed version of OSINT use the url `http://127.0.0.1:9906/`
 
 
