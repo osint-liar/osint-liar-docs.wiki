@@ -4,7 +4,7 @@
 OSINT LIAR (Open Source Intelligence Local Internet ARchive) is a comprehensive tool designed for professionals in digital investigative fields. This tool leverages advanced functionality within your web browser and open-source data to gather, analyze, and present information, aiding in various investigative contexts.
 
 ## Key Features
-- **Data Collection**: Automates the gathering of publicly available information from multiple online sources.
+- **[Data Collection](Data-Collection)**: Automates the gathering of publicly available information from multiple online sources.
 - **Data Analysis**: Offers advanced analytics capabilities, including pattern detection and data correlation.
 - **Visualization**: Provides robust visualization tools to map out data points and trends clearly.
 - **Reporting**: Enables users to generate detailed reports based on the collected and analyzed data.
