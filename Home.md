@@ -26,7 +26,7 @@ For a detailed guides on how to effectively use OSINT LIAR, go to our YouTube ch
 - Reports
 
 ## OSINT LIAR - API
-- Swagger Docs
+- [Swagger Docs (in development)](https://osint-liar.github.io/api-docs/)
 
 
 
