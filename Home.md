@@ -10,14 +10,24 @@ OSINT LIAR (Open Source Intelligence Local Internet ARchive) is a comprehensive 
 - **Reporting**: Enables users to generate detailed reports based on the collected and analyzed data.
 
 ## Getting Started
-1. **Installation**: Ensure that your system meets the minimum requirements, then download and install OSINT LIAR from the official repository.
-2. **Configuration**: Follow the setup wizard to configure the initial settings, including data sources and security preferences.
-3. **Running Queries**: Input your search parameters in the query field and hit the search button to retrieve data.
-4. **Analyzing Results**: Use the analysis tools to filter and sort your results, or apply advanced analytical techniques for deeper insights.
-5. **Report Generation**: Compile your findings into reports through the report generation feature, customizing the layout and content as needed.
+- **Installation**: Ensure that your system meets the minimum requirements, then download and install OSINT LIAR from the official repository.
+- **Configuration**: Follow the setup wizard to configure the initial settings, including data sources and security preferences.
+- **Running Queries**: Input your search parameters in the query field and hit the search button to retrieve data.
+- **Analyzing Results**: Use the analysis tools to filter and sort your results, or apply advanced analytical techniques for deeper insights.
+- **Report Generation**: Compile your findings into reports through the report generation feature, customizing the layout and content as needed.
 
-## Tutorial Video
-For a detailed guides on how to effectively use OSINT LIAR, go to our YouTube channel[https://www.youtube.com/@osintliar](https://www.youtube.com/@osintliar)
+## Tutorial Videos
+For a detailed guides on how to effectively use OSINT LIAR, go to our YouTube channel [https://www.youtube.com/@osintliar](https://www.youtube.com/@osintliar)
+
+## OSINT LIAR - UI
+- Dashboard
+- Configuration Options
+- Reports
+
+## OSINT LIAR - API
+- Swagger Docs
+
+
 
 ## Support and Contact
 If you encounter any issues or have questions, please contact our support team at [support@bakerstreet.llc](support@bakerstreet.llc).
