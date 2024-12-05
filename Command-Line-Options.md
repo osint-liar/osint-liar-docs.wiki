@@ -83,7 +83,7 @@ Here is an example of running the OSINT LIAR CLI with multiple options:
 Lia.Cli --data-dir /data --log-file-path /logs/log.txt --web-host-url https://host.osintliar.com/
 ```
 
-This configuration runs the server on port 9090, stores data files in `/data`, logs in `/logs/log.txt`, and sets the web host URL to `https://host.osintliar.com`.
+This configuration runs the server, stores data files in `/data`, logs in `/logs/log.txt`, and sets the web host URL to `https://host.osintliar.com`.
 
 ## Additional Information
 
