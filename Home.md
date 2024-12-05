@@ -6,12 +6,13 @@ OSINT LIAR (Open Source Intelligence Local Internet ARchive) is a comprehensive 
 
 ## Key Features
 - **[Data Collection](Data-Collection)**: Automates the gathering of publicly available information from multiple online sources.
-- **Data Analysis**: Offers advanced analytics capabilities, including pattern detection and data correlation.
-- **Visualization**: Provides robust visualization tools to map out data points and trends clearly.
-- **Reporting**: Enables users to generate detailed reports based on the collected and analyzed data.
+- **[Data Extraction](Data-Extraction)**: Automate extracting people, places, dates, and metadata from a variety of online sources.
+- **[Data Analysis](Data-Analysis)**: Offers advanced analytics capabilities, including pattern detection and data correlation.
+- **[Data Visualization](Data-Visualization)**: Provides robust visualization tools to map out data points and trends clearly.
+- **[Reporting Templates](Reporting-Templates)**: Enables users to generate detailed reports based on the collected, extracted, and analyzed data.
 
 ## Getting Started
-- **Installation**: Ensure that your system meets the minimum requirements, then download and install OSINT LIAR from the official repository.
+- **[Installation](Installation)**: Ensure that your system meets the minimum requirements, then download and install OSINT LIAR from the official repository.
 - **Configuration**: Follow the setup wizard to configure the initial settings, including data sources and security preferences.
 - **Running Queries**: Input your search parameters in the query field and hit the search button to retrieve data.
 - **Analyzing Results**: Use the analysis tools to filter and sort your results, or apply advanced analytical techniques for deeper insights.
