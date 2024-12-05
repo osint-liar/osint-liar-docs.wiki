@@ -27,11 +27,12 @@ For a detailed guides on how to effectively use OSINT LIAR, go to our YouTube ch
 
 ## OSINT LIAR - API
 - [Swagger Docs (in development)](https://osint-liar.github.io/api-docs/)
+- [Command Line Options ](Command-Line-Options)
 
 
 
 ## Support and Contact
-If you encounter any issues or have questions, please contact our support team at [support@bakerstreet.llc](support@bakerstreet.llc).
+If you encounter any issues or have questions, please contact our support team at [support@bakerstreet.llc](mailto:support@bakerstreet.llc).
 
 ## Feedback
 Your feedback is crucial for us to improve OSINT LIAR. Please submit any feedback or suggestions through our feedback portal or directly via email.
