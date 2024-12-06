@@ -56,10 +56,10 @@ The OSINT LIAR command-line interface (CLI) provides a variety of options to con
 #### `--web-host-url`
 - **Description**: Specifies the URL for the web host.
 - **Type**: `string`
-- **Default Value**: `http:127.0.0.1:9906`
+- **Default Value**: `http://127.0.0.1:9906/`
 - **Example**:
   ```bash
-  LiaCli --web-host-url http:127.0.0.1:9906
+  LiaCli --web-host-url http://127.0.0.1:9906/
   ```
 
 ### Miscellaneous Options
