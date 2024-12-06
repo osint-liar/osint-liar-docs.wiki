@@ -120,3 +120,8 @@ This should display the installed version of OSINT LIAR.
 
 By following these steps, you should have OSINT LIAR successfully installed and ready for use.
 
+You can start the program up by entering:
+```bash
+Lia.Cli -u
+```
+
