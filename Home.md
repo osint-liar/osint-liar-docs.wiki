@@ -12,7 +12,11 @@ OSINT LIAR (Open Source Intelligence Local Internet ARchive) is a comprehensive 
 - **[Reporting Templates](Reporting-Templates)**: Enables users to generate detailed reports based on the collected, extracted, and analyzed data.
 
 ## Getting Started
-- **[Installation](Installation)**: Ensure that your system meets the minimum requirements, then download and install OSINT LIAR from the official repository.
+- **Installation**: Ensure that your system meets the minimum requirements, then download and install OSINT LIAR from the official repository.
+  - **[Windows Installation](Windows-Installation)**: Learn more about installing OSINT LIAR on Windows
+  - **[Linux Installation](Linux-Installation)**: Learn more about installing OSINT LIAR on Linux
+  - **[Docker Installation](Docker-Installation)**: Learn more about running OSINT LIAR in Windows
+
 - **Configuration**: Follow the setup wizard to configure the initial settings, including data sources and security preferences.
 - **Running Queries**: Input your search parameters in the query field and hit the search button to retrieve data.
 - **Analyzing Results**: Use the analysis tools to filter and sort your results, or apply advanced analytical techniques for deeper insights.
