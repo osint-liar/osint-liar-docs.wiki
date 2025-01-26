@@ -6,9 +6,12 @@ Here are the instructions for running the docker image locally.
 
 ```shell
 docker volume create ol-api-volume # create a volume to persist OSINT LIAR's database
-docker run -e USERS='dcardin@bakerstreet.llc' --expose 9906 --name ol-api -v ol-api-volume:/.local/share/Lia -v ol-api-volume:/usr/share/Lia osintliar/osint-liar-api # start the docker container and mount the data and log directories for persistence through restarts
-docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' ol-api # get the ip address of the container
+docker run -e USERS='YOUR_EMAIL@ADDRESS_YOU_REGISTERED_WITH' -p 172.30.100.105:9906:9906/tcp --name ol-api -v ol-api-volume:/.local/share/Lia -v ol-api-volume:/usr/share/Lia osintliar/osint-liar-api # start the docker container and mount the data and log directories for persistence through restarts
 ```
 
+### Docker Start 
+After using the run command, you MOST use the command to start the container after stopping it. You will get an error otherwise.
+`docker start ol-api`
+
 ### Configure the UI
-Docker will assign its own IP address..
+You will receive and email that will help automate the registration process using through the OSINT LIAR Chrome extension. 
